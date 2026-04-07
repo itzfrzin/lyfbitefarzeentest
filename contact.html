@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - LyfBite</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="design-system.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="logo">Lyf<span>Bite</span></a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="personalization.html">Personalize</a>
+        <a href="tracker.html">Tracker</a>
+        <a href="plus.html">LyfBite Plus</a>
+        <a href="rewards.html">Rewards</a>
+        <a href="orders.html">My Orders</a>
+        <a href="billing.html" class="nav-cart" title="Cart">🛒</a>
+        <a href="settings.html" class="nav-settings" title="Settings">⚙️</a>
+        <button id="theme-toggle" class="theme-toggle" aria-label="Toggle Dark Mode">🌓</button>
+      </div>
+    </div>
+  </nav>
+
+  <main style="max-width: 800px; margin: 4rem auto; padding: 2rem;">
+    <h1 style="color: var(--ds-primary); margin-bottom: 2rem; text-align: center;">Get in Touch</h1>
+    <p style="color: var(--ds-text-secondary); line-height: 1.6; margin-bottom: 3rem; text-align: center;">Have a question about your AI meal plan or LyfBite Plus subscription? We're here to help.</p>
+
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; margin-bottom: 3rem;">
+      <div class="glass" style="padding: 2rem; border-radius: var(--radius-lg); box-shadow: var(--shadow-sm); text-align: center;">
+        <h3 style="color: var(--ds-text-primary); margin-bottom: 1rem;">Customer Support</h3>
+        <p style="color: var(--ds-text-secondary); margin-bottom: 1rem;">Available 24/7 for AI Meal Plan help and app inquiries.</p>
+        <a href="mailto:support@lyfbite.com" style="color: var(--ds-primary); font-weight: 600; text-decoration: none;">support@lyfbite.com</a>
+      </div>
+
+      <div class="glass" style="padding: 2rem; border-radius: var(--radius-lg); box-shadow: var(--shadow-sm); text-align: center;">
+        <h3 style="color: var(--ds-text-primary); margin-bottom: 1rem;">Delivery Queries</h3>
+        <p style="color: var(--ds-text-secondary); margin-bottom: 1rem;">Questions concerning your physical meal delivery status.</p>
+        <a href="mailto:delivery@lyfbite.com" style="color: var(--ds-primary); font-weight: 600; text-decoration: none;">delivery@lyfbite.com</a>
+      </div>
+    </div>
+
+    <div class="glass" style="padding: 3rem; border-radius: var(--radius-lg); box-shadow: var(--shadow-md);">
+      <h2 style="color: var(--ds-primary); margin-bottom: 2rem;">Send a Message</h2>
+      <form action="#" method="GET" style="display: flex; flex-direction: column; gap: 1.5rem;">
+        <div class="input-group">
+          <label for="name" style="color: var(--ds-text-primary);">Full Name</label>
+          <input type="text" id="name" placeholder="E.g., Sarah Jenkins" required style="width: 100%; padding: 0.75rem; border: 1px solid var(--ds-border); border-radius: var(--radius-sm); background: transparent; color: var(--ds-text-primary);">
+        </div>
+        
+        <div class="input-group">
+          <label for="email" style="color: var(--ds-text-primary);">Email Address</label>
+          <input type="email" id="email" placeholder="you@example.com" required style="width: 100%; padding: 0.75rem; border: 1px solid var(--ds-border); border-radius: var(--radius-sm); background: transparent; color: var(--ds-text-primary);">
+        </div>
+
+        <div class="input-group">
+          <label for="message" style="color: var(--ds-text-primary);">How can we help?</label>
+          <textarea id="message" rows="5" placeholder="Let us know what you need..." required style="width: 100%; padding: 0.75rem; border: 1px solid var(--ds-border); border-radius: var(--radius-sm); background: transparent; color: var(--ds-text-primary);"></textarea>
+        </div>
+
+        <button type="submit" class="btn-primary" style="padding: 1rem; margin-top: 1rem; border: none; font-weight: 600; font-size: 1rem; cursor: pointer;">Send Message</button>
+      </form>
+    </div>
+  </main>
+
+  <footer class="footer" id="main-footer">
+    <div class="footer-content">
+      <div class="footer-logo">Lyf<span>Bite</span></div>
+      <p>Fuel your body. Simplify your life.</p>
+      <div class="footer-links">
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="terms.html">Terms of Service</a>
+        <a href="contact.html">Contact Us</a>
+        <a href="delivery.html">Delivery Policy</a>
+      </div>
+      <p class="copyright">&copy; 2026 LyfBite Inc. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="common.js"></script>
+</body>
+</html>

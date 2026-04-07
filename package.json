@@ -1,0 +1,14 @@
+{
+  "name": "lyfbite-site",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "@google/genai": "^1.46.0",
+    "dotenv": "^17.3.1",
+    "express": "^5.1.0"
+  }
+}
